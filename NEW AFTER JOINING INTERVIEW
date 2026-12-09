@@ -1,0 +1,210 @@
+1.What is Azure Databricks?
+->it is a cloud based data analytics platform on Microsoft azure,
+designed for data engineering,data analytics,ml and ai
+
+-> unified platform to process,transform ,store and analyze large volumnes of data
+
+2.what is apache spark?
+->It is open source distributed computing framwork used for processing and 
+analyzing large voulem of data. divides in dataset in smaller partitions
+and processes them parallel acorss working nodes ,improvbs performance and 
+scalability
+
+What is Spark SQL?
+What is a DataFrame in PySpark?
+What is the difference between RDD and DataFrame?
+What is the difference between Spark SQL and PySpark?
+How do you create a DataFrame?
+How do you read CSV files using PySpark?
+How do you read Parquet files?
+What is the difference between select() and selectExpr()?
+What is the difference between filter() and where()?
+What is the difference between groupBy() and orderBy()?
+How do you remove duplicate records?
+What is the difference between distinct() and dropDuplicates()?
+How do you handle NULL values?
+What is the difference between fillna() and dropna()?
+Explain different types of joins in PySpark.
+What is a broadcast join?
+What is a left anti join?
+What is a left semi join?
+What are window functions?
+What is the difference between row_number(), rank(), and dense_rank()?
+What is the difference between union() and unionByName()?
+What is the difference between repartition() and coalesce()?
+What is the difference between cache() and persist()?
+What is a UDF in PySpark?
+How do you write a DataFrame into a Delta table?
+
+
+What is a Spark job?
+What is a Spark stage?
+What is a Spark task?
+Explain the difference between Job, Stage, and Task.
+How does Spark execute a job?
+What triggers a Spark job?
+What is lazy evaluation?
+What is a DAG Scheduler?
+What is a Task Scheduler?
+What is a shuffle operation?
+Why is shuffling expensive?
+What is the difference between map() and flatMap()?
+What is the difference between reduceByKey() and groupByKey()?
+What is the difference between collect() and take()?
+What is the difference between count() and show()?
+What happens internally when we execute groupBy()?
+What happens internally during a Spark join?
+How does Spark handle task failures?
+What is fault tolerance in Spark?
+How can you monitor Spark jobs
+
+
+What is performance optimization in Spark?
+How do you optimize a slow PySpark job?
+What is partitioning?
+What is the difference between partitioning and bucketing?
+What is data skew?
+How do you identify data skew?
+How do you handle data skew?
+What is a broadcast join?
+When should you use a broadcast join?
+What is predicate pushdown?
+What is partition pruning?
+What is Adaptive Query Execution?
+What is the Catalyst Optimizer?
+What is the Tungsten execution engine?
+How do you reduce shuffle operations?
+What is the small-file problem?
+How do you optimize Delta tables?
+What is Z-Ordering?
+What is the purpose of explain() in Spark?
+How would you troubleshoot a Spark job that takes too long?
+
+
+What is Delta Lake?
+What is the difference between Delta Lake and Parquet?
+What are ACID transactions?
+What is a Delta table?
+What is the Delta transaction log?
+What is Delta Lake Time Travel?
+How do you retrieve an older version of a Delta table?
+What is the MERGE operation?
+What is the difference between MERGE, UPDATE, and DELETE?
+What is the OPTIMIZE command?
+What is the VACUUM command?
+What is the difference between OPTIMIZE and VACUUM?
+What is schema enforcement?
+What is schema evolution?
+What is the difference between overwrite and append modes?
+What is Change Data Feed?
+What is Delta Live Tables, now associated with Lakeflow Declarative Pipelines?
+What is the Medallion Architecture?
+Explain Bronze, Silver, and Gold layers.
+How do you troubleshoot a failed Delta Lake operation?
+
+What is Python?
+What are the main features of Python?
+What are Python's built-in data types?
+What is the difference between a list and a tuple?
+What is the difference between a list and a set?
+What is a dictionary?
+What is the difference between mutable and immutable objects?
+What is list comprehension?
+What is a lambda function?
+What is the difference between *args and **kwargs?
+What is the difference between == and is?
+What is exception handling?
+What is the difference between try, except, and finally?
+What is object-oriented programming?
+Explain the four pillars of OOP.
+What is inheritance?
+What is polymorphism?
+What is a generator?
+What is the difference between shallow copy and deep copy?
+How do you handle large datasets in Python?
+
+What is SQL?
+What are DDL, DML, DCL, and TCL?
+What is the difference between WHERE and HAVING?
+What is the difference between DELETE, TRUNCATE, and DROP?
+What is a primary key?
+What is a foreign key?
+Explain different types of SQL joins.
+What is a self join?
+What is a subquery?
+What is a correlated subquery?
+What is a CTE?
+What is the difference between CTE and subquery?
+What are window functions?
+What is the difference between RANK() and DENSE_RANK()?
+What is the difference between UNION and UNION ALL?
+What is normalization?
+What is denormalization?
+What is a star schema?
+What is the difference between fact and dimension tables?
+How do you optimize a slow SQL query?
+
+What is Scala?
+Why is Scala used with Apache Spark?
+What is the difference between val and var?
+What is the difference between Scala and Java?
+What are collections in Scala?
+What is a case class?
+What is pattern matching in Scala?
+What is an Option in Scala?
+What is the difference between map() and flatMap() in Scala?
+How do you create a Spark DataFrame using Scala?
+
+What is Java?
+What are the main features of Java?
+What is the difference between JDK, JRE, and JVM?
+What are the four pillars of OOP?
+What is the difference between method overloading and overriding?
+What is the difference between an abstract class and an interface?
+What is the difference between ArrayList and LinkedList?
+What is a HashMap?
+How does exception handling work in Java?
+How can Java be used with Apache Spark?
+
+
+Write a Python program to reverse a string.
+Write a program to check whether a string is a palindrome.
+Write a program to find the second-largest number in a list.
+Write a program to count character frequencies.
+Write a program to remove duplicates from a list.
+SQL Coding
+Write a SQL query to find the second-highest salary.
+Write a query to find duplicate records.
+Write a query to delete duplicate records while keeping one.
+Write a query to find the top three salaries in each department.
+Write a query to calculate a running total.
+PySpark Coding
+Write PySpark code to read a CSV file.
+Write PySpark code to remove duplicate records.
+Write PySpark code to handle NULL values.
+Write PySpark code to join two DataFrames.
+Write PySpark code to find the second-highest salary.
+Write PySpark code using row_number().
+Write PySpark code to aggregate sales by department.
+Write PySpark code to convert a string column into a date.
+Write PySpark code to write data into a Delta table.
+Write PySpark code to perform an upsert using Delta Lake MERGE.
+11. Project-Based and Scenario Questions (15 Questions)
+
+Nandan, this section is especially relevant because you've been preparing your Shipment Tracking & Delivery Performance data-engineering project profile.
+
+Explain your data-engineering project.
+What was the objective of your project?
+Which technologies did you use?
+Explain the end-to-end architecture of your project.
+How did you implement the Medallion Architecture?
+What transformations did you perform in the Silver layer?
+How did you create fact and dimension tables?
+What is a surrogate key, and why did you use SHA-256?
+How did you handle duplicate records?
+How did you handle NULL values?
+What challenges did you face during development?
+How did you optimize your PySpark transformations?
+How did you validate data quality?
+How would you handle a failed data pipeline?
+What improvements would you make to your project?
